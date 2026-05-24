@@ -1,1 +1,5 @@
-venv/
+# Virtual environment
+Secure_V2I_Communication/venv/
+
+# Ignore walkthrough file
+Secure_V2I_Communication/walkthrough.md
